@@ -1,6 +1,6 @@
 # 📖 新手指南
 
-- [首页 · 快速开始](Home)
+- [首页 · 快速开始](首页-快速开始)
 - [片源是什么？](片源是什么)
 - [选择你的接入方式](选择你的接入方式)
 
@@ -16,5 +16,4 @@
 - [安全与隐私](安全与隐私)
 - [常见问题 FAQ](常见问题)
 - [词汇表](词汇表)
-- [返回下载页](https://github.com/65tiankehan/tengriqaghan/releases)
-
+- [⬇️ 下载应用](https://github.com/65tiankehan/tengriqaghan-releases/releases/latest)
